@@ -37,7 +37,17 @@ Class names are from the 9.1.1 jar. Line numbers would only match a decompiled c
 - **Reproduce:** let a `byzantines/religiousvillage` grow without trading until it needs more than 16 of one log type.
 - **Fix that worked:** return 0 from `getSinkRequiredGoods` when the building is the town hall.
 
-## 3. Animals are replaced endlessly at pens without a fence (Seen)
+## 3. A raid stands still when an archer cannot see his target (Seen)
+
+- **What happens:** the last bandit of a raid stood outside the town hall and shot at a defender inside. The arrows hit the wall (nine were
+  stuck in it), the defenders did not react, and nothing moved for over a minute. The village stays "under attack" and nobody works until the
+  raid times out after 23,000 ticks.
+- **Cause:** `CombatGoalSupport.shouldHoldAndFire` only checks the distance (5 to 20 blocks), not the line of sight, so the archer never walks on.
+  Defenders look for raiders within 5 blocks only.
+- **Reproduce:** raid a village with archers (a Norman `banditlair` has three) whose defenders gather inside a building.
+- **Fix that worked:** hold and fire only when `hasLineOfSight(target)`. The same stuck raid then ended within 12 seconds.
+
+## 4. Animals are replaced endlessly at pens without a fence (Seen)
 
 - **What happens:** cattle at the Inuit lake wander off and the village keeps adding more. One village had 36 cows after about two weeks.
 - **Cause:** `VillageEnvironmentHelper.updatePens` counts animals only within 15 blocks of the building and tops the pen up when some
@@ -47,7 +57,7 @@ Class names are from the 9.1.1 jar. Line numbers would only match a decompiled c
 - **Note:** seen with modded cows, which may wander differently from vanilla ones.
 - **Fix that worked:** each animal remembers its pen, and strays within 64 blocks are moved back at night.
 
-## 4. Four foods are misspelt in the villager settings, so they do nothing (Read)
+## 5. Four foods are misspelt in the villager settings, so they do nothing (Read)
 
 - **Where:** `villager_config/default.json` and `muslimrules.json`.
 - **Cause:** the ids do not exist, and unknown ids are skipped.
@@ -61,13 +71,13 @@ Class names are from the 9.1.1 jar. Line numbers would only match a decompiled c
 
 - **Effect:** Inuit stews never help children grow or raise the chance of a birth, and olive oil never helps births.
 
-## 5. Mayan buildings need a statue that nobody can make (Read)
+## 6. Mayan buildings need a statue that nobody can make (Read)
 
 - `craft_mayanstatue` makes `millenaire:mayan_statue` (the block).
 - Mayan buildings cost `millenaire:wall_mayan_statue` (the wall decoration). No job makes it, in all 4 Mayan village types.
 - The Indian version is right: `craft_indianstatue` makes `millenaire:wall_indian_statue`.
 
-## 6. Some villagers collect goods and never put them down (Seen for the first, Read for the rest)
+## 7. Some villagers collect goods and never put them down (Seen for the first, Read for the rest)
 
 They have a job that gathers the item, but it is not in `bring_back_home_goods` and no shop they deliver to accepts it.
 
@@ -86,18 +96,18 @@ They have a job that gathers the item, but it is not in `bring_back_home_goods` 
 | Norman | `herbalist` | light blue and yellow dye |
 | Inuit | `inuit_lonefisherman` | cod |
 
-## 7. Byzantine church removes its own bookshelves (Seen)
+## 8. Byzantine church removes its own bookshelves (Seen)
 
 - `church_a_warehouse_a` places 8 bookshelves. The church's last upgrade, `church_a_13`, covers the same spots with air, so they vanish.
 - Seen in two separate worlds, always the same 8 blocks.
 
-## 8. Torches vanish when a building is placed all at once (Seen)
+## 9. Torches vanish when a building is placed all at once (Seen)
 
 - **What happens:** 12 torches are missing from each Byzantine `birchtower` and `jungletower`, and about 50 from the Mayan `questpyramid`.
 - **Likely cause (not confirmed):** a "guess the wall" torch marker is first placed as a floor torch. `StructureTemplate.placeInWorld`
   then removes it for having no floor, before `BuildingPlacer.applyFacingGuess` can turn it into a wall torch.
 
-## 9. Fittings with nothing holding them up (Read, minor)
+## 10. Fittings with nothing holding them up (Read, minor)
 
 In 249 building designs, at least one torch, wall torch or ladder has no block to hold it in the finished blueprint. They stay until a
 neighbouring block changes, then drop.

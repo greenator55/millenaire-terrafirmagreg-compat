@@ -128,6 +128,7 @@ public class TestMod {
         }));
         root.then(Commands.literal("chain").executes(c -> { String r; try { r = chain(c.getSource().getLevel()); Files.writeString(Path.of("chain.txt"), r); } catch (Exception e) { r = e.toString(); } return say(c.getSource(), r.length() + " written " + r.substring(0, Math.min(200, r.length()))); }));
         root.then(Commands.literal("trees").then(Commands.argument("x", IntegerArgumentType.integer()).then(Commands.argument("z", IntegerArgumentType.integer()).executes(c -> say(c.getSource(), trees(c.getSource().getLevel(), IntegerArgumentType.getInteger(c, "x"), IntegerArgumentType.getInteger(c, "z")))))));
+        War.register(root);
         root.then(Commands.literal("fly").then(Commands.argument("path", StringArgumentType.greedyString()).executes(c -> { String[] s = StringArgumentType.getString(c, "path").split(" "); FLY = new Fly(c.getSource().getServer().overworld(), Integer.parseInt(s[0]), Integer.parseInt(s[1]), Integer.parseInt(s[2]), Integer.parseInt(s[3]), Double.parseDouble(s[4]), Integer.parseInt(s[5])); return say(c.getSource(), "flying"); })));
         root.then(Commands.literal("flight").executes(c -> say(c.getSource(), FLY == null ? "not flying" : FLY.toString())));
         root.then(Commands.literal("watch").executes(c -> { WATCH = !WATCH; return say(c.getSource(), "watch " + WATCH); }));

@@ -10,7 +10,7 @@ What the CurseForge project (ID 1908119) was created with. Version 0.2.1 was sub
 | Summary | Makes Millénaire's villages work with TerraFirmaCraft's crops, animals and blocks in TerraFirmaGreg. Unofficial add-on. |
 | Categories | Addons, World Gen > Structures |
 | Licence | MIT |
-| File | `build/tfc-villages.jar` (0.2.1 was submitted; 0.2.3 fixes villages not appearing) |
+| File | `build/tfc-villages.jar` (0.2.1 was submitted; 0.2.3 fixes villages not appearing; 0.2.4 fixes raids that stand still) |
 | Release type | Beta |
 | Game version | Minecraft 1.20.1, Forge, Java 17, client and server |
 | Relations | Required: Millénaire. Do not add TerraFirmaCraft: TerraFirmaGreg's core mod contains its own copy, so CurseForge would install a second one |
@@ -26,12 +26,13 @@ It adds no removed vanilla items back and changes no TerraFirmaGreg files.
 **You need**
 
 - Minecraft 1.20.1 with Forge 47
-- Millénaire **9.1.1** exactly
+- Millénaire **9.1.1 for Minecraft 1.20.1** exactly, from [millenaire.org](https://www.millenaire.org/downloads). The 9.1.1 on CurseForge is
+  for Minecraft 1.21.1 and does not work here.
 - TerraFirmaGreg-Modern (tested with 0.13.21). It has not been tested with TerraFirmaCraft on its own.
 
-Start a new world: villages appear in newly explored land.
+Villages appear as you explore, at least 250 blocks from the world spawn.
 
-**This is a beta.** Raids, full quest lines and long play have not been tested, so back up your world. It is an unofficial add-on: please
+**This is a beta.** Full quest lines, raids by your own villages and long play have not been tested, so back up your world. It is an unofficial add-on: please
 report problems here, not to the Millénaire, TerraFirmaCraft or TerraFirmaGreg teams.
 
 ## Checklist

@@ -41,6 +41,7 @@ public final class JsonTranslate {
             return new ByteArrayInputStream(raw); // let Millenaire report its own syntax errors
         }
         if (edits != null) Edits.apply(root, edits);
+        if (relPath.contains("/villagers/") && root.isJsonObject()) Weapons.note(relPath, root.getAsJsonObject());
         JsonElement out = walk(root, "");
         if (out != null && out.isJsonObject()) {
             JsonObject file2 = out.getAsJsonObject();

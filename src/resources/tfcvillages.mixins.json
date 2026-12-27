@@ -40,7 +40,9 @@
     "OwnJobsMixin",
     "SettingsMixin",
     "ChunkTimingMixin",
-    "SurveyMixin"
+    "SurveyMixin",
+    "WeaponsMixin",
+    "ArchersMixin"
   ],
   "injectors": {
     "defaultRequire": 1

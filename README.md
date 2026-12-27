@@ -37,7 +37,8 @@ other mods in that pack.
 
 ## Known limits
 
-- Diplomacy, raids and full quest lines have not been tested, and neither has play beyond about 26 in-game days.
+- Raids and diplomacy were tested on a test server with a few villages. Full quest lines, raids by villages a player controls, and play
+  beyond about 26 in-game days have not been tested.
 - Some materials a village lacks, such as iron, are made at a villager's home without TerraFirmaCraft's metalworking.
 - See [DESIGN.md](DESIGN.md) for how it works and how it was tested.
 

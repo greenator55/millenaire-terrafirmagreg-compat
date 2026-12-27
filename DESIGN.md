@@ -49,6 +49,7 @@ Millénaire keeps its vanilla vocabulary internally. The add-on translates at it
 - `tfcv bench <culture>`: real villagers do each of their jobs once in their real workplaces.
 - `trace.py`: for every village type, which needed items nobody there can make, compared with original Millénaire.
 - `reachable.py`: works out from the data whether each village type can finish every building by itself.
+- `tfcv war`, `fighters`, `plan`, `relation`, `talk`, `drift` (test mod): raids and diplomacy.
 - `natural.py`, `cultures.py`, `winter.py`: full days, hands off. `roam.py`: natural generation in new land that is held loaded. `fly.py`: natural generation
   the way a player meets it, with only a moving circle of land loaded (`roam.py` alone missed that no villages appeared in real play).
 - `tfcv deliver | trade | eat | grain | audit | files | data`: deliveries, shops, food, and the delete list.
