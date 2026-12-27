@@ -38,4 +38,4 @@ report problems here, not to the Millénaire, TerraFirmaCraft or TerraFirmaGreg 
 
 - [ ] Tell Millénaire's authors about it. Their mod is All Rights Reserved. None of its files are included here, but the add-on hooks into
       its code, so it is worth asking whether they are happy with it
-- [ ] Add a project logo (400 x 400 or larger, not Millénaire's or TerraFirmaCraft's artwork)
+- [ ] Add the project logo, `logo/logo.png` (original artwork, drawn by `logo/make_logo.py`)

@@ -1,5 +1,7 @@
 # Millénaire: TerraFirmaGreg Compat
 
+<img src="logo/logo.png" width="200" alt="A timber-framed village house and a field of grain on layered rock">
+
 An add-on for [Millénaire](https://millenaire.org) that makes its villages live by TerraFirmaCraft's rules, built for the
 TerraFirmaGreg-Modern modpack.
 
