@@ -1,6 +1,6 @@
 # CurseForge page
 
-What to enter when creating the project. Nothing here has been uploaded yet.
+What the CurseForge project (ID 1908119) was created with. Version 0.2.1 was submitted for review on 2026-12-27.
 
 | Field | Value |
 |---|---|
@@ -8,12 +8,12 @@ What to enter when creating the project. Nothing here has been uploaded yet.
 | Author | greenator55 |
 | Class | Mods |
 | Summary | Makes Millénaire's villages work with TerraFirmaCraft's crops, animals and blocks in TerraFirmaGreg. Unofficial add-on. |
-| Categories | World Gen, or whichever fits best |
+| Categories | Addons, World Gen > Structures |
 | Licence | MIT |
 | File | `build/tfc-villages.jar` (version 0.2.1) |
 | Release type | Beta |
 | Game version | Minecraft 1.20.1, Forge, Java 17, client and server |
-| Relations | Required: Millénaire, TerraFirmaCraft |
+| Relations | Required: Millénaire. Do not add TerraFirmaCraft: TerraFirmaGreg's core mod contains its own copy, so CurseForge would install a second one |
 
 ## Description
 
@@ -34,8 +34,8 @@ Start a new world: villages appear in newly explored land.
 **This is a beta.** Raids, full quest lines and long play have not been tested, so back up your world. It is an unofficial add-on: please
 report problems here, not to the Millénaire, TerraFirmaCraft or TerraFirmaGreg teams.
 
-## Before uploading
+## Checklist
 
 - [ ] Tell Millénaire's authors about it. Their mod is All Rights Reserved. None of its files are included here, but the add-on hooks into
       its code, so it is worth asking whether they are happy with it
-- [ ] Add the project logo, `logo/logo.png` (original artwork, drawn by `logo/make_logo.py`)
+- [x] Add the project logo, `logo/logo.png` (original artwork, drawn by `logo/make_logo.py`)
