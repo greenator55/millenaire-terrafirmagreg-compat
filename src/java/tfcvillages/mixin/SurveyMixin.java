@@ -14,8 +14,8 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-/** Millenaire measures the land of a chunk once, just after it loads, and gives up for good if the chunk cannot be read yet. That is what happens to most
- *  chunks around a travelling player, and a village site needs all its chunks measured, so none ever appeared. Such chunks are now measured a little later. */
+/** The backup for ChunkTimingMixin. Millenaire measures the land of a chunk once and gives up for good if the chunk cannot be read, and a village site needs all
+ *  its chunks measured. A chunk that was missed is now measured a little later. */
 @Mixin(value = SiteHunter.class, remap = false)
 public abstract class SurveyMixin {
     @Unique private static final int TFCV$PER_TICK = 12, TFCV$LOOKS = 256, TFCV$GIVE_UP = 2400;

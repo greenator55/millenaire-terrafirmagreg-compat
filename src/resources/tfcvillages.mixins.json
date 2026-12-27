@@ -39,6 +39,7 @@
     "CottageMixin",
     "OwnJobsMixin",
     "SettingsMixin",
+    "ChunkTimingMixin",
     "SurveyMixin"
   ],
   "injectors": {

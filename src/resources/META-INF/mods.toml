@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="tfcvillages"
-version="0.2.2"
+version="0.2.3"
 displayName="Millénaire: TerraFirmaGreg Compat"
 authors="greenator55"
 description="Makes Millénaire's villages work with TerraFirmaCraft's crops, animals and blocks in TerraFirmaGreg. An unofficial add-on; it changes no TerraFirmaGreg files."

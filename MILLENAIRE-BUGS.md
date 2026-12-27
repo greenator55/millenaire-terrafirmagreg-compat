@@ -19,8 +19,10 @@ Class names are from the 9.1.1 jar. Line numbers would only match a decompiled c
   `MinecraftServer.execute` instead, which can run the work at once, while the chunk is still exposed. (1.21.1 was read, not run.)
 - **Reproduce:** fly in a straight line through new land, then run `/millenaire dev sites`: every candidate stays "not judged yet". Chunks held
   loaded with `/forceload` hide the problem.
-- **Fix that worked:** when `getChunkNow` returns `null`, remember the chunk and measure it a little later. On the same seed and route,
-  empty readings went from 85% to none, and villages and lone buildings found went from 0 to 5.
+- **Fixes that worked:** calling `server.execute(task)` in `ChunkLoadTasks.queue`, as 1.21.1 does, or remembering the chunk when `getChunkNow`
+  returns `null` and measuring it a little later. On the same seed and route, empty readings went from 85% to none with either, and villages
+  and lone buildings found went from 0 to 5. Neither stalled the server in flights over new land and back over saved land. The add-on uses the
+  first, with the second as a backup.
 
 ## 2. Villages stop growing for good when someone living in the town hall wants logs (Seen)
 
