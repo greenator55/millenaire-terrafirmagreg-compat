@@ -32,7 +32,7 @@ It adds no removed vanilla items back and changes no TerraFirmaGreg files.
 
 Villages appear as you explore, at least 250 blocks from the world spawn.
 
-**This is a beta.** Full quest lines, raids by your own villages and long play have not been tested, so back up your world. It is an unofficial add-on: please
+**This is a beta.** Full quest lines, several players at once and long play have not been tested, so back up your world. It is an unofficial add-on: please
 report problems here, not to the Millénaire, TerraFirmaCraft or TerraFirmaGreg teams.
 
 ## Checklist

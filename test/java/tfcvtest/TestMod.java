@@ -129,7 +129,7 @@ public class TestMod {
         root.then(Commands.literal("chain").executes(c -> { String r; try { r = chain(c.getSource().getLevel()); Files.writeString(Path.of("chain.txt"), r); } catch (Exception e) { r = e.toString(); } return say(c.getSource(), r.length() + " written " + r.substring(0, Math.min(200, r.length()))); }));
         root.then(Commands.literal("trees").then(Commands.argument("x", IntegerArgumentType.integer()).then(Commands.argument("z", IntegerArgumentType.integer()).executes(c -> say(c.getSource(), trees(c.getSource().getLevel(), IntegerArgumentType.getInteger(c, "x"), IntegerArgumentType.getInteger(c, "z")))))));
         War.register(root);
-        root.then(Commands.literal("fly").then(Commands.argument("path", StringArgumentType.greedyString()).executes(c -> { String[] s = StringArgumentType.getString(c, "path").split(" "); FLY = new Fly(c.getSource().getServer().overworld(), Integer.parseInt(s[0]), Integer.parseInt(s[1]), Integer.parseInt(s[2]), Integer.parseInt(s[3]), Double.parseDouble(s[4]), Integer.parseInt(s[5])); return say(c.getSource(), "flying"); })));
+        root.then(Commands.literal("fly").then(Commands.argument("path", StringArgumentType.greedyString()).executes(c -> { String[] s = StringArgumentType.getString(c, "path").split(" "); War.STAY = false; FLY = new Fly(c.getSource().getServer().overworld(), Integer.parseInt(s[0]), Integer.parseInt(s[1]), Integer.parseInt(s[2]), Integer.parseInt(s[3]), Double.parseDouble(s[4]), Integer.parseInt(s[5])); return say(c.getSource(), "flying"); })));
         root.then(Commands.literal("flight").executes(c -> say(c.getSource(), FLY == null ? "not flying" : FLY.toString())));
         root.then(Commands.literal("watch").executes(c -> { WATCH = !WATCH; return say(c.getSource(), "watch " + WATCH); }));
         root.then(Commands.literal("seen").executes(c -> { StringBuilder b = new StringBuilder(); SEEN.forEach((k, v) -> b.append(k).append(" ").append(v).append("\n")); try { Files.writeString(Path.of("seen.txt"), b.toString()); } catch (Exception e) { } return say(c.getSource(), "goal samples " + SEEN.size()); }));
@@ -466,7 +466,7 @@ public class TestMod {
         Fly(ServerLevel l, int x0, int z0, int x1, int z1, double v, int r) { this.l = l; this.x0 = x0; this.z0 = z0; this.x1 = x1; this.z1 = z1; this.v = v; this.r = r; n = Math.max(1, Math.hypot(x1 - x0, z1 - z0)); }
         void tick() {
             ticks++; at = Math.min(n, at + v / 20); int x = (int) (x0 + (x1 - x0) * at / n), z = (int) (z0 + (z1 - z0) * at / n), cx = x >> 4, cz = z >> 4;
-            var p = org.millenaire.test.TestPlayerManager.get(); if (p != null) { p.teleportTo(l, x + .5, 160, z + .5, 0, 0); org.millenaire.test.TestPlayerManager.confirmTeleport(); }
+            var p = War.STAY ? null : org.millenaire.test.TestPlayerManager.get(); if (p != null) { p.teleportTo(l, x + .5, 160, z + .5, 0, 0); org.millenaire.test.TestPlayerManager.confirmTeleport(); }
             var src = l.getChunkSource(); waiting = 0;
             for (var it = held.values().iterator(); it.hasNext(); ) { var c = it.next(); if (Math.hypot(c.x - cx, c.z - cz) > r + 1) { src.removeRegionTicket(T, c, 2, c); it.remove(); } else if (src.getChunkNow(c.x, c.z) == null) waiting++; }
             for (int d = 0; d <= r && waiting < 32; d++) for (int a = -d; a <= d; a++) for (int b = -d; b <= d; b++) if (Math.max(Math.abs(a), Math.abs(b)) == d && Math.hypot(a, b) <= r + .5 && waiting < 32) {
