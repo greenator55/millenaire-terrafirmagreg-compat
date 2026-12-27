@@ -38,7 +38,8 @@
     "HaulageMixin",
     "CottageMixin",
     "OwnJobsMixin",
-    "SettingsMixin"
+    "SettingsMixin",
+    "SurveyMixin"
   ],
   "injectors": {
     "defaultRequire": 1

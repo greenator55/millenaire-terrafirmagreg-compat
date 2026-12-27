@@ -9,7 +9,20 @@ so each entry says how it was found:
 
 Class names are from the 9.1.1 jar. Line numbers would only match a decompiled copy, so methods are given instead.
 
-## 1. Villages stop growing for good when someone living in the town hall wants logs (Seen)
+## 1. No villages appear for a travelling player (Seen, 1.20.1 version only)
+
+- **What happens:** exploring new land finds no villages at all. In a real single-player world, 8,191 of the 8,374 chunks that had been
+  generated had no terrain readings, so no village site was ever judged.
+- **Cause:** the chunk load listener in `Millenaire` hands its work to `ChunkLoadTasks.queue`, which always queues a `TickTask`. By the time it
+  runs, Forge no longer exposes the chunk that is being loaded (`ChunkHolder.currentlyLoading`), and the chunk's own future is often not
+  complete yet. `SiteHunter.onChunkLoad` then gets `null` from `getChunkNow` and returns, and nothing tries again. The 1.21.1 version calls
+  `MinecraftServer.execute` instead, which can run the work at once, while the chunk is still exposed. (1.21.1 was read, not run.)
+- **Reproduce:** fly in a straight line through new land, then run `/millenaire dev sites`: every candidate stays "not judged yet". Chunks held
+  loaded with `/forceload` hide the problem.
+- **Fix that worked:** when `getChunkNow` returns `null`, remember the chunk and measure it a little later. On the same seed and route,
+  empty readings went from 85% to none, and villages and lone buildings found went from 0 to 5.
+
+## 2. Villages stop growing for good when someone living in the town hall wants logs (Seen)
 
 - **What happens:** a Byzantine religious village stopped building on day 4 and did nothing until day 8. Its woodcutter's house held
   875 acacia logs. The town hall held 16 and the next building needed 50.
@@ -22,7 +35,7 @@ Class names are from the 9.1.1 jar. Line numbers would only match a decompiled c
 - **Reproduce:** let a `byzantines/religiousvillage` grow without trading until it needs more than 16 of one log type.
 - **Fix that worked:** return 0 from `getSinkRequiredGoods` when the building is the town hall.
 
-## 2. Animals are replaced endlessly at pens without a fence (Seen)
+## 3. Animals are replaced endlessly at pens without a fence (Seen)
 
 - **What happens:** cattle at the Inuit lake wander off and the village keeps adding more. One village had 36 cows after about two weeks.
 - **Cause:** `VillageEnvironmentHelper.updatePens` counts animals only within 15 blocks of the building and tops the pen up when some
@@ -32,7 +45,7 @@ Class names are from the 9.1.1 jar. Line numbers would only match a decompiled c
 - **Note:** seen with modded cows, which may wander differently from vanilla ones.
 - **Fix that worked:** each animal remembers its pen, and strays within 64 blocks are moved back at night.
 
-## 3. Four foods are misspelt in the villager settings, so they do nothing (Read)
+## 4. Four foods are misspelt in the villager settings, so they do nothing (Read)
 
 - **Where:** `villager_config/default.json` and `muslimrules.json`.
 - **Cause:** the ids do not exist, and unknown ids are skipped.
@@ -46,13 +59,13 @@ Class names are from the 9.1.1 jar. Line numbers would only match a decompiled c
 
 - **Effect:** Inuit stews never help children grow or raise the chance of a birth, and olive oil never helps births.
 
-## 4. Mayan buildings need a statue that nobody can make (Read)
+## 5. Mayan buildings need a statue that nobody can make (Read)
 
 - `craft_mayanstatue` makes `millenaire:mayan_statue` (the block).
 - Mayan buildings cost `millenaire:wall_mayan_statue` (the wall decoration). No job makes it, in all 4 Mayan village types.
 - The Indian version is right: `craft_indianstatue` makes `millenaire:wall_indian_statue`.
 
-## 5. Some villagers collect goods and never put them down (Seen for the first, Read for the rest)
+## 6. Some villagers collect goods and never put them down (Seen for the first, Read for the rest)
 
 They have a job that gathers the item, but it is not in `bring_back_home_goods` and no shop they deliver to accepts it.
 
@@ -71,18 +84,18 @@ They have a job that gathers the item, but it is not in `bring_back_home_goods` 
 | Norman | `herbalist` | light blue and yellow dye |
 | Inuit | `inuit_lonefisherman` | cod |
 
-## 6. Byzantine church removes its own bookshelves (Seen)
+## 7. Byzantine church removes its own bookshelves (Seen)
 
 - `church_a_warehouse_a` places 8 bookshelves. The church's last upgrade, `church_a_13`, covers the same spots with air, so they vanish.
 - Seen in two separate worlds, always the same 8 blocks.
 
-## 7. Torches vanish when a building is placed all at once (Seen)
+## 8. Torches vanish when a building is placed all at once (Seen)
 
 - **What happens:** 12 torches are missing from each Byzantine `birchtower` and `jungletower`, and about 50 from the Mayan `questpyramid`.
 - **Likely cause (not confirmed):** a "guess the wall" torch marker is first placed as a floor torch. `StructureTemplate.placeInWorld`
   then removes it for having no floor, before `BuildingPlacer.applyFacingGuess` can turn it into a wall torch.
 
-## 8. Fittings with nothing holding them up (Read, minor)
+## 9. Fittings with nothing holding them up (Read, minor)
 
 In 249 building designs, at least one torch, wall torch or ladder has no block to hold it in the finished blueprint. They stay until a
 neighbouring block changes, then drop.

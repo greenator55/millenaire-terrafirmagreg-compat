@@ -26,17 +26,18 @@ It also works around a few bugs in Millénaire 9.1.1, listed in [MILLENAIRE-BUGS
 ## What you need
 
 - Minecraft 1.20.1 with Forge 47
-- Millénaire **9.1.1** for 1.20.1 exactly (other versions are refused, because the add-on hooks into its code)
+- Millénaire **9.1.1** for 1.20.1 exactly, from [millenaire.org](https://www.millenaire.org/downloads): CurseForge only has the version for
+  1.21.1. Other versions are refused, because the add-on hooks into its code
 - TerraFirmaGreg-Modern (tested with 0.13.21)
 
-Put `tfc-villages.jar` in the `mods` folder next to Millénaire. Start a new world: villages appear in newly explored land.
+Put `tfc-villages.jar` in the `mods` folder next to Millénaire. Villages appear as you explore, at least 250 blocks from the world spawn.
 
 It has only been tested inside TerraFirmaGreg-Modern. TerraFirmaCraft on its own will not work properly, because some of the goods come from
 other mods in that pack.
 
 ## Known limits
 
-- Raids and full quest lines have not been tested, and neither has play beyond about 26 in-game days.
+- Diplomacy, raids and full quest lines have not been tested, and neither has play beyond about 26 in-game days.
 - Some materials a village lacks, such as iron, are made at a villager's home without TerraFirmaCraft's metalworking.
 - See [DESIGN.md](DESIGN.md) for how it works and how it was tested.
 
