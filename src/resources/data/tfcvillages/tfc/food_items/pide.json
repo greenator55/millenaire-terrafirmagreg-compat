@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "millenaire:pide"
+ },
+ "hunger": 6,
+ "saturation": 2.0,
+ "decay_modifier": 1.5,
+ "grain": 1.5,
+ "protein": 1.0,
+ "dairy": 0.5
+}

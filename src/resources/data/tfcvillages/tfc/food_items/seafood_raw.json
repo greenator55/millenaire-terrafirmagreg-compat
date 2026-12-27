@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "millenaire:seafood_raw"
+ },
+ "hunger": 2,
+ "saturation": 0.0,
+ "decay_modifier": 1.5,
+ "protein": 0.5
+}

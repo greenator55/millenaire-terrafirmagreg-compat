@@ -1,0 +1,277 @@
+{
+ "byzantines": {
+  "villager": "wife_byzantine",
+  "goals": [
+   "millenaire:cottage_cauldron",
+   "millenaire:cottage_purplecarpet",
+   "millenaire:cottage_yellowcarpet",
+   "millenaire:cottage_iconmedium",
+   "millenaire:cottage_iconlarge"
+  ],
+  "town_halls": [
+   "thorthodoxo",
+   "themporikos",
+   "thstratiotike"
+  ],
+  "deliver": [
+   "minecraft:cauldron",
+   "minecraft:purple_carpet",
+   "minecraft:yellow_carpet",
+   "millenaire:wall_byzantine_icon_medium",
+   "millenaire:wall_byzantine_icon_large"
+  ],
+  "bring_home": {}
+ },
+ "indian": {
+  "villager": "peasantwife",
+  "goals": [
+   "millenaire:cottage_stone",
+   "millenaire:cottage_iron",
+   "millenaire:cottage_hay",
+   "millenaire:cottage_kapok",
+   "millenaire:cottage_bluecarpet",
+   "millenaire:cottage_redcarpet",
+   "millenaire:cottage_banner",
+   "millenaire:cottage_sandstone",
+   "millenaire:cottage_whitebrick",
+   "millenaire:cottage_wool",
+   "millenaire:cottage_ochrestone",
+   "millenaire:cottage_redstone"
+  ],
+  "town_halls": [
+   "townhall"
+  ],
+  "deliver": [
+   "tfc:rock/bricks/limestone",
+   "minecraft:iron_ingot",
+   "minecraft:hay_block",
+   "tfc:wood/log/kapok",
+   "minecraft:blue_carpet",
+   "minecraft:red_carpet",
+   "minecraft:white_banner",
+   "tfc:raw_sandstone/yellow",
+   "millenaire:decorated_brick_white",
+   "minecraft:white_wool",
+   "millenaire:ochre_sandstone_carved",
+   "millenaire:red_sandstone_carved"
+  ],
+  "bring_home": {
+   "adivasipeasant": [
+    "minecraft:feather",
+    "minecraft:egg"
+   ],
+   "peasantwife": [
+    "minecraft:feather",
+    "minecraft:egg"
+   ]
+  }
+ },
+ "inuits": {
+  "villager": "inuit_wife",
+  "goals": [
+   "millenaire:cottage_stone",
+   "millenaire:cottage_banner",
+   "millenaire:cottage_hidehanging",
+   "millenaire:cottage_carving",
+   "millenaire:cottage_bone",
+   "millenaire:cottage_cauldron"
+  ],
+  "town_halls": [
+   "inuittownhall"
+  ],
+  "deliver": [
+   "tfc:rock/bricks/limestone",
+   "minecraft:white_banner",
+   "millenaire:wall_hide_hanging",
+   "millenaire:inuit_carving",
+   "minecraft:bone_block",
+   "minecraft:cauldron"
+  ],
+  "bring_home": {
+   "inuit_lonefisherman": [
+    "tfc:food/cod"
+   ]
+  }
+ },
+ "japanese": {
+  "villager": "peasantwife",
+  "goals": [
+   "millenaire:cottage_stone",
+   "millenaire:cottage_iron",
+   "millenaire:cottage_gold",
+   "millenaire:cottage_wool",
+   "millenaire:cottage_bookshelf",
+   "millenaire:cottage_gravel"
+  ],
+  "town_halls": [
+   "japanesetownhall"
+  ],
+  "deliver": [
+   "tfc:rock/bricks/limestone",
+   "minecraft:iron_ingot",
+   "minecraft:gold_ingot",
+   "minecraft:white_wool",
+   "tfc:wood/planks/oak_bookshelf",
+   "tfc:rock/gravel/limestone"
+  ],
+  "bring_home": {
+   "loneminer": [
+    "tfc:rock/gravel/limestone"
+   ],
+   "peasant": [
+    "minecraft:feather",
+    "minecraft:egg"
+   ],
+   "peasantwife": [
+    "millenaire:ikayaki",
+    "minecraft:ink_sac"
+   ]
+  }
+ },
+ "mayan": {
+  "villager": "peasantwife",
+  "goals": [
+   "millenaire:cottage_stone",
+   "millenaire:cottage_mayanstatue",
+   "millenaire:cottage_wool",
+   "millenaire:cottage_mayangold"
+  ],
+  "town_halls": [
+   "mayantownhall"
+  ],
+  "deliver": [
+   "tfc:rock/bricks/limestone",
+   "millenaire:wall_mayan_statue",
+   "minecraft:white_wool",
+   "millenaire:mayan_gold_block"
+  ],
+  "bring_home": {}
+ },
+ "norman": {
+  "villager": "wife",
+  "goals": [
+   "millenaire:cottage_stone",
+   "millenaire:cottage_iron",
+   "millenaire:cottage_gold",
+   "millenaire:cottage_bookshelf",
+   "millenaire:cottage_redcarpet",
+   "millenaire:cottage_yellowcarpet",
+   "millenaire:cottage_whitecarpet",
+   "millenaire:cottage_bluecarpet",
+   "millenaire:cottage_banner",
+   "millenaire:cottage_timberplain",
+   "millenaire:cottage_timbercross",
+   "millenaire:cottage_stained_white",
+   "millenaire:cottage_stained_yellow",
+   "millenaire:cottage_stained_yellow_red",
+   "millenaire:cottage_stained_green_blue",
+   "millenaire:cottage_stained_red_blue",
+   "millenaire:cottage_rosette",
+   "millenaire:cottage_tapestry",
+   "millenaire:cottage_cauldron",
+   "millenaire:cottage_blackwood",
+   "millenaire:cottage_oak",
+   "millenaire:cottage_spruce",
+   "millenaire:cottage_wool",
+   "millenaire:cottage_glass"
+  ],
+  "town_halls": [
+   "townhall"
+  ],
+  "deliver": [
+   "tfc:rock/bricks/limestone",
+   "minecraft:iron_ingot",
+   "minecraft:gold_ingot",
+   "tfc:wood/planks/oak_bookshelf",
+   "minecraft:red_carpet",
+   "minecraft:yellow_carpet",
+   "minecraft:white_carpet",
+   "minecraft:blue_carpet",
+   "minecraft:white_banner",
+   "millenaire:timber_frame_plain",
+   "millenaire:timber_frame_cross",
+   "millenaire:stained_glass_white",
+   "millenaire:stained_glass_yellow",
+   "millenaire:stained_glass_yellow_red",
+   "millenaire:stained_glass_green_blue",
+   "millenaire:stained_glass_red_blue",
+   "millenaire:rosette",
+   "millenaire:wall_tapestry",
+   "minecraft:cauldron",
+   "tfc:wood/log/blackwood",
+   "tfc:wood/log/oak",
+   "tfc:wood/log/spruce",
+   "minecraft:white_wool",
+   "minecraft:glass"
+  ],
+  "bring_home": {
+   "herbalist": [
+    "minecraft:light_blue_dye",
+    "minecraft:yellow_dye"
+   ]
+  }
+ },
+ "seljuk": {
+  "villager": "turk_peasantwife",
+  "goals": [
+   "millenaire:cottage_spruce",
+   "millenaire:cottage_stone",
+   "millenaire:cottage_iron",
+   "millenaire:cottage_hay",
+   "millenaire:cottage_wallcarpet_large",
+   "millenaire:cottage_wallcarpet_medium",
+   "millenaire:cottage_wallcarpet_small",
+   "millenaire:cottage_whitecarpet",
+   "millenaire:cottage_light_bluecarpet",
+   "millenaire:cottage_gold",
+   "millenaire:cottage_mudbrick_decorated",
+   "millenaire:cottage_mudbrick_ornamented",
+   "millenaire:cottage_mudbrick_smooth",
+   "millenaire:cottage_wool",
+   "millenaire:cottage_banner"
+  ],
+  "town_halls": [
+   "townhall"
+  ],
+  "deliver": [
+   "tfc:wood/log/spruce",
+   "tfc:rock/bricks/limestone",
+   "minecraft:iron_ingot",
+   "minecraft:hay_block",
+   "millenaire:wall_carpet_large",
+   "millenaire:wall_carpet_medium",
+   "millenaire:wall_carpet_small",
+   "minecraft:white_carpet",
+   "minecraft:light_blue_carpet",
+   "minecraft:gold_ingot",
+   "millenaire:mud_brick_seljuk_decorated",
+   "millenaire:mud_brick_seljuk_ornamented",
+   "millenaire:mud_brick_smooth",
+   "minecraft:white_wool",
+   "minecraft:white_banner"
+  ],
+  "bring_home": {
+   "turk_headfarmer": [
+    "millenaire:olives"
+   ],
+   "turk_peasant": [
+    "millenaire:mud_brick",
+    "tfc:food/wheat"
+   ],
+   "turk_richwoman": [
+    "minecraft:yellow_dye",
+    "minecraft:light_blue_dye",
+    "minecraft:red_dye"
+   ],
+   "turk_shepherd": [
+    "minecraft:bone"
+   ],
+   "turk_stonecrafter": [
+    "millenaire:mud_brick"
+   ],
+   "turk_richpeasantwife": [
+    "millenaire:cotton"
+   ]
+  }
+ }
+}

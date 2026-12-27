@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "millenaire:ayran"
+ },
+ "hunger": 0,
+ "saturation": 0.0,
+ "decay_modifier": 1.5,
+ "water": 15.0,
+ "dairy": 0.5
+}

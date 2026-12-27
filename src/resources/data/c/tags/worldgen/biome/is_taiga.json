@@ -1,0 +1,25 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfg:earth/highlands",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/old_mountains",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/doline_highlands",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/shilin_highlands",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/rocky_plateau",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+#!/bin/bash
+# runs console commands with trimmed output:  report.sh <chars> cmd...
+n=$1; shift; python tools/rcon.py "$@" 2>&1 | cut -c1-$n

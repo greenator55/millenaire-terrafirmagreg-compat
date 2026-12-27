@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "millenaire:lokum"
+ },
+ "hunger": 2,
+ "saturation": 0.5,
+ "decay_modifier": 0.5,
+ "grain": 0.3,
+ "fruit": 0.3
+}

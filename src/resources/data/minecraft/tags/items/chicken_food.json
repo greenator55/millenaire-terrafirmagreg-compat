@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfc:seeds/wheat",
+   "required": false
+  },
+  {
+   "id": "tfc:food/wheat_grain",
+   "required": false
+  }
+ ]
+}

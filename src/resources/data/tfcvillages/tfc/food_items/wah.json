@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "millenaire:wah"
+ },
+ "hunger": 6,
+ "saturation": 3.0,
+ "decay_modifier": 1.5,
+ "grain": 1.0,
+ "vegetables": 0.5,
+ "protein": 2.0
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "millenaire:inuitpotatostew"
+ },
+ "hunger": 6,
+ "saturation": 2.0,
+ "decay_modifier": 1.5,
+ "water": 3.0,
+ "vegetables": 2.0
+}

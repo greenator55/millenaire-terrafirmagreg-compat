@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "millenaire:calva"
+ },
+ "hunger": 0,
+ "saturation": 0.0,
+ "decay_modifier": 0.1,
+ "water": 5.0,
+ "fruit": 0.2
+}

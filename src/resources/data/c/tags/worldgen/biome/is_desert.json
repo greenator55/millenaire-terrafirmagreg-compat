@@ -1,0 +1,41 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfg:earth/badlands",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/burren_badlands",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/buttes",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/mesas",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/hoodoos",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/dune_sea",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/grassy_dunes",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/salt_flats",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/mud_flats",
+   "required": false
+  }
+ ]
+}

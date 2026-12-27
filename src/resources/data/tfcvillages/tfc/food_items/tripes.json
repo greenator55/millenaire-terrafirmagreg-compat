@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "millenaire:tripes"
+ },
+ "hunger": 6,
+ "saturation": 3.0,
+ "decay_modifier": 1.5,
+ "vegetables": 0.5,
+ "protein": 2.5
+}

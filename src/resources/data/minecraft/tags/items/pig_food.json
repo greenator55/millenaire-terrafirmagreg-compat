@@ -1,0 +1,29 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfc:food/carrot",
+   "required": false
+  },
+  {
+   "id": "tfc:food/onion",
+   "required": false
+  },
+  {
+   "id": "tfc:food/beet",
+   "required": false
+  },
+  {
+   "id": "tfc:food/potato",
+   "required": false
+  },
+  {
+   "id": "tfc:food/cabbage",
+   "required": false
+  },
+  {
+   "id": "tfc:food/wheat",
+   "required": false
+  }
+ ]
+}

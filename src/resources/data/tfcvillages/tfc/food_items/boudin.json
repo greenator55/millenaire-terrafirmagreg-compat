@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "millenaire:boudin"
+ },
+ "hunger": 4,
+ "saturation": 2.0,
+ "decay_modifier": 1.5,
+ "protein": 2.0
+}

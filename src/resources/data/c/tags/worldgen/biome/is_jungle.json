@@ -1,0 +1,45 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfg:earth/tower_karst_plains",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/tower_karst_hills",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/tower_karst_highlands",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/tower_karst_canyons",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/cenote_hills",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/cenote_rolling_hills",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/cenote_highlands",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/cenote_plateau",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/canyons",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/low_canyons",
+   "required": false
+  }
+ ]
+}

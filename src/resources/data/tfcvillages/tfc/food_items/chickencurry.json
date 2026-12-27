@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "millenaire:chickencurry"
+ },
+ "hunger": 6,
+ "saturation": 3.0,
+ "decay_modifier": 1.5,
+ "grain": 0.5,
+ "vegetables": 1.0,
+ "protein": 2.0
+}

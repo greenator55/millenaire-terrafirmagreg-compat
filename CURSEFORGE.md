@@ -1,0 +1,41 @@
+# CurseForge page
+
+What to enter when creating the project. Nothing here has been uploaded yet.
+
+| Field | Value |
+|---|---|
+| Name | Millénaire: TerraFirmaGreg Compat |
+| Author | greenator55 |
+| Class | Mods |
+| Summary | Makes Millénaire's villages work with TerraFirmaCraft's crops, animals and blocks in TerraFirmaGreg. Unofficial add-on. |
+| Categories | World Gen, or whichever fits best |
+| Licence | MIT |
+| File | `build/tfc-villages.jar` (version 0.2.1) |
+| Release type | Beta |
+| Game version | Minecraft 1.20.1, Forge, Java 17, client and server |
+| Relations | Required: Millénaire, TerraFirmaCraft |
+
+## Description
+
+This add-on lets [Millénaire](https://millenaire.org) villages live by TerraFirmaCraft's rules in the TerraFirmaGreg-Modern modpack.
+Villagers farm the crops that suit the climate, keep TerraFirmaCraft livestock, build with blocks that hold up under its physics, and
+trade in its goods. They also gather or make what a building needs when nobody in the village produces it, so a village can grow by itself.
+
+It adds no removed vanilla items back and changes no TerraFirmaGreg files.
+
+**You need**
+
+- Minecraft 1.20.1 with Forge 47
+- Millénaire **9.1.1** exactly
+- TerraFirmaGreg-Modern (tested with 0.13.21). It has not been tested with TerraFirmaCraft on its own.
+
+Start a new world: villages appear in newly explored land.
+
+**This is a beta.** Raids, full quest lines and long play have not been tested, so back up your world. It is an unofficial add-on: please
+report problems here, not to the Millénaire, TerraFirmaCraft or TerraFirmaGreg teams.
+
+## Before uploading
+
+- [ ] Tell Millénaire's authors about it. Their mod is All Rights Reserved. None of its files are included here, but the add-on hooks into
+      its code, so it is worth asking whether they are happy with it
+- [ ] Add a project logo (400 x 400 or larger, not Millénaire's or TerraFirmaCraft's artwork)

@@ -1,0 +1,25 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfg:earth/plateau",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/plateau_wide",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/grassy_dunes",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/rocky_plateau",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/stone_circles",
+   "required": false
+  }
+ ]
+}

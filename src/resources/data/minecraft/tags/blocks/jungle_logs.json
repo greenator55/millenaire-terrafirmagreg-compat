@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfc:wood/log/kapok",
+   "required": false
+  },
+  {
+   "id": "tfc:wood/wood/kapok",
+   "required": false
+  }
+ ]
+}

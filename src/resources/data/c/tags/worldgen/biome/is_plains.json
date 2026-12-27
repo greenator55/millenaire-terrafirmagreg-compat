@@ -1,0 +1,33 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfg:earth/plains",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/lowlands",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/rolling_hills",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/burren_plains",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/doline_plains",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/cenote_plains",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/shilin_plains",
+   "required": false
+  }
+ ]
+}

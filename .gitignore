@@ -1,0 +1,22 @@
+# Only what is listed here is shared. Everything else stays on this computer: built files, test servers, and other people's work
+# (decompiled or unpacked mods, name mappings, Java and Forge tools), which may not be redistributed.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/DESIGN.md
+!/MILLENAIRE-BUGS.md
+!/CURSEFORGE.md
+!/src/
+!/test/
+!/cam/
+!/tools/
+
+/tools/*/
+/tools/*.tsrg
+/tools/local.env
+__pycache__/
+*.jar
+*.class
+*.log

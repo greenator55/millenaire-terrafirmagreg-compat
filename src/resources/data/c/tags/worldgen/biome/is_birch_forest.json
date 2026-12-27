@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfg:earth/doline_rolling_hills",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/doline_plateau",
+   "required": false
+  },
+  {
+   "id": "tfg:earth/shilin_hills",
+   "required": false
+  }
+ ]
+}

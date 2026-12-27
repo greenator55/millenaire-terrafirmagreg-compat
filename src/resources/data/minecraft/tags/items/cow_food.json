@@ -1,0 +1,29 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfc:food/wheat",
+   "required": false
+  },
+  {
+   "id": "tfc:food/barley",
+   "required": false
+  },
+  {
+   "id": "tfc:food/rye",
+   "required": false
+  },
+  {
+   "id": "tfc:food/oat",
+   "required": false
+  },
+  {
+   "id": "tfc:food/maize",
+   "required": false
+  },
+  {
+   "id": "tfc:food/wheat_grain",
+   "required": false
+  }
+ ]
+}
