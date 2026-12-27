@@ -41,7 +41,6 @@
     "SettingsMixin",
     "ChunkTimingMixin",
     "SurveyMixin",
-    "WeaponsMixin",
     "ArchersMixin"
   ],
   "injectors": {

@@ -17,6 +17,8 @@ problems with it here, not to them.
 - **Farming:** farmers sow the TerraFirmaCraft crop that suits the climate, and wait when nothing would grow.
 - **Animals:** villages keep TerraFirmaCraft livestock, with feeding, familiarity, breeding pairs and old age.
 - **Building:** walls that would slide under TerraFirmaCraft's physics use blocks that hold, and buildings cost what they are made of.
+- **Fighting:** guards, bandits and workers fight with TerraFirmaCraft weapons, which hit as hard as they do for anyone else. Soldiers still
+  take better weapons from their village's shops.
 - **Trading:** shops deal in TerraFirmaCraft goods, and food keeps its age when it is bought or sold.
 - **Self-sufficient villages:** household villagers gather or make building materials that nobody in the village produces, and only while a
   building project needs them.

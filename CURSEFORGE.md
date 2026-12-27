@@ -10,7 +10,7 @@ What the CurseForge project (ID 1908119) was created with. Version 0.2.1 was sub
 | Summary | Makes Millénaire's villages work with TerraFirmaCraft's crops, animals and blocks in TerraFirmaGreg. Unofficial add-on. |
 | Categories | Addons, World Gen > Structures |
 | Licence | MIT |
-| File | `build/tfc-villages.jar` (0.2.1 was submitted; 0.2.3 fixes villages not appearing; 0.2.4 fixes raids that stand still) |
+| File | `build/tfc-villages.jar` (0.2.1 was submitted; 0.2.3 fixes villages not appearing; 0.2.5 fixes raids that stand still and gives fighters TFC weapons) |
 | Release type | Beta |
 | Game version | Minecraft 1.20.1, Forge, Java 17, client and server |
 | Relations | Required: Millénaire. Do not add TerraFirmaCraft: TerraFirmaGreg's core mod contains its own copy, so CurseForge would install a second one |

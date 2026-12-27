@@ -28,10 +28,19 @@ public final class JsonTranslate {
         try (in) {
             raw = in.readAllBytes();
         }
-        // Tool rankings only describe what a tool is worth. They never create items.
         String text = new String(raw, StandardCharsets.UTF_8);
+        // Tool rankings only describe what a tool is worth. They never create items, so their ids stay, and TFC's weapons join them.
+        if (relPath.contains("tool_categories")) {
+            try {
+                JsonObject ranks = JsonParser.parseString(text).getAsJsonObject();
+                if (Arms.rank(ranks)) return new ByteArrayInputStream(ranks.toString().getBytes(StandardCharsets.UTF_8));
+            } catch (RuntimeException e) {
+                org.slf4j.LoggerFactory.getLogger("tfcvillages").warn("Could not add TFC weapons to {}", relPath, e);
+            }
+            return new ByteArrayInputStream(raw);
+        }
         JsonArray edits = Edits.of(relPath);
-        if (relPath.contains("tool_categories") || edits == null && !text.contains("minecraft:") && !text.contains("\"smelting\"")) {
+        if (edits == null && !text.contains("minecraft:") && !text.contains("\"smelting\"")) {
             return new ByteArrayInputStream(raw);
         }
         JsonElement root;
@@ -41,7 +50,7 @@ public final class JsonTranslate {
             return new ByteArrayInputStream(raw); // let Millenaire report its own syntax errors
         }
         if (edits != null) Edits.apply(root, edits);
-        if (relPath.contains("/villagers/") && root.isJsonObject()) Weapons.note(relPath, root.getAsJsonObject());
+        if (relPath.contains("/villagers/") && root.isJsonObject()) Arms.equip(root.getAsJsonObject());
         JsonElement out = walk(root, "");
         if (out != null && out.isJsonObject()) {
             JsonObject file2 = out.getAsJsonObject();
